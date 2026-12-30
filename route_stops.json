@@ -1,77 +1,81 @@
 {
-  "updated": "2026-12-29 11:27:01",
+  "updated": "2026-12-30 13:02:42",
   "routes": [
     {
-      "courseId": "0001600580",
-      "route": "90系統 市営バス",
-      "destination": "青葉台駅行",
+      "courseId": "0001600007",
+      "route": "211系統",
+      "destination": "福寿荘前行",
       "direction": "up",
-      "stopCount": 13,
+      "stopCount": 6,
       "stops": [
         {
-          "name": "中山駅北口",
-          "latitude": 35.514661,
-          "longitude": 139.540185
+          "name": "鶴ケ峰駅",
+          "latitude": 35.476141,
+          "longitude": 139.547649
         },
         {
-          "name": "中山大橋",
-          "latitude": 35.516802,
-          "longitude": 139.54143
+          "name": "白根町",
+          "latitude": 35.478556,
+          "longitude": 139.549179
         },
         {
-          "name": "青砥",
-          "latitude": 35.518256,
-          "longitude": 139.541479
+          "name": "白根不動入口",
+          "latitude": 35.47903,
+          "longitude": 139.552426
         },
         {
-          "name": "小山町",
-          "latitude": 35.520683,
-          "longitude": 139.537121
+          "name": "下白根橋",
+          "latitude": 35.480559,
+          "longitude": 139.557299
         },
         {
-          "name": "山下小学校前",
-          "latitude": 35.522089,
-          "longitude": 139.534706
+          "name": "旭環境センター前",
+          "latitude": 35.482309,
+          "longitude": 139.556684
         },
         {
-          "name": "山谷みどり台",
-          "latitude": 35.526451,
-          "longitude": 139.530781
+          "name": "福寿荘前",
+          "latitude": 35.482426,
+          "longitude": 139.55373
+        }
+      ]
+    },
+    {
+      "courseId": "0001600214",
+      "route": "211系統",
+      "destination": "鶴ヶ峰駅行",
+      "direction": "turugamine",
+      "stopCount": 6,
+      "stops": [
+        {
+          "name": "福寿荘前",
+          "latitude": 35.482426,
+          "longitude": 139.55373
         },
         {
-          "name": "宮前",
-          "latitude": 35.527682,
-          "longitude": 139.525636
+          "name": "旭環境センター前",
+          "latitude": 35.482365,
+          "longitude": 139.556896
         },
         {
-          "name": "さつきが丘",
-          "latitude": 35.529121,
-          "longitude": 139.522067
+          "name": "下白根橋",
+          "latitude": 35.479469,
+          "longitude": 139.556499
         },
         {
-          "name": "青葉台営業所前",
-          "latitude": 35.531762,
-          "longitude": 139.517242
+          "name": "白根不動入口",
+          "latitude": 35.478949,
+          "longitude": 139.552579
         },
         {
-          "name": "しらとり台",
-          "latitude": 35.534332,
-          "longitude": 139.517397
+          "name": "白根町",
+          "latitude": 35.478372,
+          "longitude": 139.548876
         },
         {
-          "name": "つつじが丘（青葉区）",
-          "latitude": 35.537013,
-          "longitude": 139.517149
-        },
-        {
-          "name": "えのき橋",
-          "latitude": 35.541304,
-          "longitude": 139.516366
-        },
-        {
-          "name": "青葉台駅",
-          "latitude": 35.543635,
-          "longitude": 139.516922
+          "name": "鶴ケ峰駅",
+          "latitude": 35.476141,
+          "longitude": 139.547649
         }
       ]
     }
