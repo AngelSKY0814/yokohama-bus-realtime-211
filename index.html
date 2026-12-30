@@ -6,8 +6,8 @@
 <title>横浜市営バス バスロケーション211</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:relative;min-height:2800px;overflow:auto}
-.line{position:absolute;left:330px;top:0;width:10px;height:1020px;background:#ff9900;border-radius:10px}
+body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:relative;min-height:1220px;overflow:auto}
+.line{position:absolute;left:330px;top:0;width:10px;height:1220px;background:#ff9900;border-radius:10px}
 .station{position:absolute;left:320px;width:30px;height:30px;background:#fff;border:5px solid #ff9900;border-radius:50%;z-index:5}
 .station-name{position:absolute;left:20px;width:270px;font-size:20px;font-weight:bold;line-height:30px}
 .bus{position:absolute;width:155px;min-height:58px;background:#0066cc;color:#fff;border-radius:12px;padding:6px 9px;font-size:15px;font-weight:bold;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.30);transition:top .8s ease,left .8s ease;z-index:100}
@@ -36,11 +36,12 @@ body{background:#f5f5f5;font-family:"Yu Gothic","Meiryo",sans-serif;position:rel
    画面に表示する共通停留所
 ---------------------------------------- */
 const stationNames=[
-  "福寿荘前","旭環境センター前","白根不動","白根町","鶴ヶ峰駅"
+  "福寿荘前","旭環境センター前","下白根橋","白根不動","白根町","鶴ヶ峰駅"
 ];
 
 const displayTop={
-  "福寿荘前":100,"旭環境センター前":300,"白根不動":500,"白根町":700,"鶴ヶ峰駅":900
+  "福寿荘前":100,"旭環境センター前":300,"下白根橋":500,"白根不動":700,"白根町":900
+  "鶴ヶ峰駅":1100
 };
 
 for(const name of stationNames){
